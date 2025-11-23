@@ -1,0 +1,197 @@
+
+import { Product, User, UserRole, InventoryItem, Order } from './types';
+import { IMAGES } from './assets';
+
+export const INITIAL_PRODUCTS: Product[] = [
+  {
+    id: '1',
+    name: 'Somali Honey Cake',
+    category: 'Cakes',
+    price: 1200,
+    image: IMAGES.PRODUCT_HONEY_CAKE,
+    description: 'Traditional soft honey cake with a hint of cardamom.',
+    available: true,
+  },
+  {
+    id: '2',
+    name: 'Mandazi Pack (6pcs)',
+    category: 'Snacks',
+    price: 150,
+    image: IMAGES.PRODUCT_MANDAZI,
+    description: 'Freshly fried, soft, and sweet Swahili doughnuts.',
+    available: true,
+  },
+  {
+    id: '3',
+    name: 'Swahili Coconut Bread',
+    category: 'Bread',
+    price: 250,
+    image: IMAGES.PRODUCT_COCONUT_BREAD,
+    description: 'Rich bread infused with coconut milk.',
+    available: true,
+  },
+  {
+    id: '4',
+    name: 'Chocolate Doughnuts',
+    category: 'Pastries',
+    price: 80,
+    image: IMAGES.PRODUCT_DOUGHNUTS,
+    description: 'Glazed with premium chocolate.',
+    available: true,
+  },
+  {
+    id: '5',
+    name: 'Vanilla Tea (Somali Shaah)',
+    category: 'Beverages',
+    price: 50,
+    image: IMAGES.PRODUCT_TEA,
+    description: 'Spiced tea with milk and aromatic spices.',
+    available: true,
+  },
+  {
+    id: '6',
+    name: 'Beef Samosas (4pcs)',
+    category: 'Snacks',
+    price: 200,
+    image: IMAGES.PRODUCT_SAMOSA,
+    description: 'Crispy pastry filled with spiced minced beef.',
+    available: true,
+  },
+  {
+    id: '7',
+    name: 'Meat Pie',
+    category: 'Snacks',
+    price: 120,
+    image: IMAGES.PRODUCT_MEAT_PIE,
+    description: 'Flaky pastry pocket stuffed with savory meat.',
+    available: true,
+  },
+  {
+    id: '8',
+    name: 'Black Forest Cake',
+    category: 'Cakes',
+    price: 2500,
+    image: IMAGES.PRODUCT_BLACK_FOREST,
+    description: 'Layers of chocolate sponge, cherries, and whipped cream.',
+    available: true,
+  },
+  {
+    id: '9',
+    name: 'Family Bread Loaf',
+    category: 'Bread',
+    price: 100,
+    image: IMAGES.PRODUCT_BREAD_LOAF,
+    description: 'Soft white sandwich bread, perfect for breakfast.',
+    available: true,
+  },
+  {
+    id: '10',
+    name: 'Fresh Mango Juice',
+    category: 'Beverages',
+    price: 150,
+    image: IMAGES.PRODUCT_JUICE_MANGO,
+    description: 'Chilled, fresh mango juice from Garissa farms.',
+    available: true,
+  },
+  {
+    id: '11',
+    name: 'Somali Coffee (Bun)',
+    category: 'Beverages',
+    price: 80,
+    image: IMAGES.PRODUCT_COFFEE,
+    description: 'Coffee husks brewed with ginger and cardamom.',
+    available: true,
+  },
+  {
+    id: '12',
+    name: 'Vanilla Cupcakes (6pcs)',
+    category: 'Cakes',
+    price: 600,
+    image: IMAGES.PRODUCT_CUPCAKES,
+    description: 'Fluffy vanilla cupcakes with buttercream frosting.',
+    available: true,
+  },
+  {
+    id: '13',
+    name: 'Butter Croissant',
+    category: 'Pastries',
+    price: 180,
+    image: IMAGES.PRODUCT_CROISSANT,
+    description: 'Buttery, flaky, and golden brown.',
+    available: true,
+  },
+  {
+    id: '14',
+    name: 'French Baguette',
+    category: 'Bread',
+    price: 150,
+    image: IMAGES.PRODUCT_BAGUETTE,
+    description: 'Crispy crust with a soft, chewy interior.',
+    available: true,
+  },
+  {
+    id: '15',
+    name: 'Choc Chip Cookies',
+    category: 'Snacks',
+    price: 50,
+    image: IMAGES.PRODUCT_COOKIES,
+    description: 'Crunchy cookies loaded with chocolate chips.',
+    available: true,
+  }
+];
+
+export const INITIAL_USERS: User[] = [
+  {
+    id: 'u1',
+    name: 'Nimco Abdi',
+    email: 'admin@tawakal.com',
+    role: UserRole.ADMIN,
+    phone: '+254 700 000000',
+    password: 'admin',
+  },
+  {
+    id: 'u2',
+    name: 'Asha Khalif',
+    email: 'baker@tawakal.com',
+    role: UserRole.STAFF,
+    phone: '+254 711 111111',
+    shift: 'Morning',
+    password: 'staff',
+  },
+  {
+    id: 'u3',
+    name: 'Fartun Abdullahi',
+    email: 'customer@gmail.com',
+    role: UserRole.CUSTOMER,
+    phone: '+254 722 222222',
+    location: 'Garissa CBD',
+    password: 'user',
+  },
+];
+
+export const INITIAL_INVENTORY: InventoryItem[] = [
+  { id: 'inv1', name: 'Wheat Flour', quantity: 50, unit: 'kg', threshold: 10 },
+  { id: 'inv2', name: 'Sugar', quantity: 30, unit: 'kg', threshold: 5 },
+  { id: 'inv3', name: 'Cooking Oil', quantity: 20, unit: 'L', threshold: 5 },
+  { id: 'inv4', name: 'Honey', quantity: 10, unit: 'L', threshold: 2 },
+  { id: 'inv5', name: 'Milk', quantity: 25, unit: 'L', threshold: 5 },
+  { id: 'inv6', name: 'Eggs', quantity: 100, unit: 'pcs', threshold: 20 },
+  { id: 'inv7', name: 'Butter', quantity: 15, unit: 'kg', threshold: 3 },
+];
+
+export const INITIAL_ORDERS: Order[] = [
+  {
+    id: 'ord1',
+    customerId: 'u3',
+    customerName: 'Fartun Abdullahi',
+    items: [
+      { ...INITIAL_PRODUCTS[0], quantity: 1 },
+      { ...INITIAL_PRODUCTS[1], quantity: 2 },
+    ],
+    total: 1500,
+    status: 'Completed',
+    date: new Date().toISOString(),
+    paymentStatus: 'Paid',
+    type: 'Delivery'
+  }
+];
